@@ -49,28 +49,35 @@
   <body>
     <main>
       <h1>Privacy Policy for Runner Shortcut Hub</h1>
-      <p>Last updated: September 14, 2026</p>
-      <p>Runner Shortcut Hub is a Chrome extension that replaces the new tab page with a customizable shortcut dashboard. Its single purpose is to help users organize and open websites from a personalized Chrome new tab page.</p>
+      <p>Last updated: November 28, 2026</p>
+      <p>Runner Shortcut Hub is a Chrome extension that replaces the new tab page with a customizable shortcut dashboard. Its single purpose is to help users organize and open websites from a personalized Chrome new tab page, with optional backups so the dashboard can be restored on another computer.</p>
 
       <h2>Data Stored Locally</h2>
-      <p>Runner Shortcut Hub stores shortcut titles, URLs, colors, icons, order and local usage counts; category names, icons, order and local usage counts; imported bookmark titles and URLs; search history and custom search-engine settings; language, appearance, layout, wallpaper and preset settings; and optional user-uploaded category icons and background images in Chrome's local extension storage.</p>
-      <p>This information is used only to display and restore the user's dashboard. It is not sent to the developer or to a developer-operated server.</p>
+      <p>Runner Shortcut Hub stores shortcut titles, URLs, descriptions, colors, icons, order and local usage counts; category names, icons, order and local usage counts; imported bookmark titles and URLs; search history and custom search-engine settings; language, appearance, layout, wallpaper and preset settings; optional user-uploaded category icons and background images; and backup settings (whether backup is connected or enabled, a device name you can edit, the time and result of the last backup, and, for folder backup, the folder you chose) in Chrome's local extension storage.</p>
+      <p>This information is used only to display, back up and restore the user's dashboard. It is not sent to the developer or to a developer-operated server.</p>
+
+      <h2>Saving the Current Page</h2>
+      <p>When you click the extension's toolbar button, press its keyboard shortcut, or choose "Add to Runner" from the right-click menu, the extension reads the URL and title of the current tab (or the URL of the link you right-clicked) so you can save it as a shortcut. It does not read page content, and it does not access any tab without one of those actions. The saved shortcut is stored locally like any other shortcut.</p>
 
       <h2>Optional Google Drive Backup</h2>
-      <p>Only when you choose Upload to Google Drive or Merge from Google Drive, the extension uses Chrome Identity and Google OAuth to access your own Google Drive. It requests only https://www.googleapis.com/auth/drive.file, for files created or used through this app, rather than access to every file in your Drive.</p>
-      <p>An upload sends saved appearance presets (including their names, identifiers, timestamps and appearance settings) and the custom wallpaper images referenced by those presets directly to Google Drive. The backup is stored as Runner Shortcut Hub/appearance-presets.json in your Drive. Website shortcuts, categories, imported bookmarks, search history, usage counts and unrelated images are not included. Downloads retrieve that preset backup and merge it into local storage; they do not automatically apply a different appearance. Backup is manual, with no background or automatic synchronization.</p>
-      <p>Google receives and stores the backup under your Google account and its own privacy terms. The developer does not receive your backup, Google account password or OAuth tokens. OAuth tokens are managed by Chrome Identity and used in memory for API requests; the extension does not write them into backups, logs or local dashboard storage. No client secret is embedded in the extension.</p>
-      <p>The use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including its Limited Use requirements. Google user data is used only for the requested preset backup and restore feature, never for advertising, sale, credit decisions, or training generalized AI models.</p>
+      <p>Google Drive features are off until you connect Google Drive. The extension then uses Chrome Identity and Google OAuth to access your own Google Drive. It requests only https://www.googleapis.com/auth/drive.file, for files created or used through this app, rather than access to every file in your Drive. Interactive sign-in happens only when you click Connect or Sign in.</p>
+      <p><strong>Complete backup.</strong> A complete backup contains your whole dashboard library: shortcuts (titles, URLs, descriptions and icons), categories, imported bookmarks, search history and search-engine settings, usage counts, appearance settings, presets, and your uploaded wallpapers and icons. It is saved as a JSON file in a visible "Runner Shortcut Hub Backups" folder in your Drive. The file name and file properties include the backup time, the device name you set, site and category counts and the extension version. Backups are created when you choose Back Up Now and, if automatic backup is on, automatically in the background: at most once every 24 hours, only after your library has changed. Automatic backup is on by default after you connect and can be turned off at any time. The newest 10 backups are kept; older backups created by the extension are moved to your Drive trash. Restoring replaces the local library only after you confirm it.</p>
+      <p><strong>Appearance-preset sync.</strong> When you choose Upload to Google Drive or Merge from Google Drive in the preset section, saved appearance presets and the custom wallpaper images they reference are stored as Runner Shortcut Hub/appearance-presets.json in your Drive and merged back on request.</p>
+      <p>Google receives and stores these backups under your Google account and its own privacy terms. The developer does not receive your backups, Google account password or OAuth tokens. OAuth tokens are managed by Chrome Identity and used in memory for API requests; the extension does not write them into backups, logs or local dashboard storage. No client secret is embedded in the extension.</p>
+      <p>The use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including its Limited Use requirements. Google user data is used only for the backup and restore features you enable, never for advertising, sale, credit decisions, or training generalized AI models.</p>
+
+      <h2>Optional Folder Backup</h2>
+      <p>You can instead choose a folder on your computer (for example, a folder inside iCloud Drive or Dropbox). While a Runner page is open, the extension writes complete backups, with the same contents described above, into a "Runner Shortcut Hub Backups" subfolder there, keeping the newest 10. The extension itself never uploads these files. If the folder is synced by a service such as iCloud Drive, Dropbox or OneDrive, that service handles the files under its own terms. Browser permission to the folder can be removed at any time, and removing the folder in the extension does not delete files already written.</p>
 
       <h2>Bookmark Access</h2>
-      <p>The extension reads Chrome bookmarks only when the user starts the bookmark import feature. Bookmark folder names, bookmark titles, and bookmark URLs selected for import are copied into the local dashboard. Bookmark data is not uploaded, sold, shared, or used for advertising.</p>
+      <p>The extension reads Chrome bookmarks only when the user starts the bookmark import feature. Bookmark folder names, bookmark titles, and bookmark URLs selected for import are copied into the local dashboard. Imported bookmarks then become part of the dashboard library, so they are included in any backups you enable. They are not sold, shared, or used for advertising.</p>
 
       <h2>Search and External Websites</h2>
       <p>When the user submits a search or opens a shortcut, Chrome navigates to the selected search engine or website. Those external sites may process the query or URL under their own privacy policies. Runner Shortcut Hub does not proxy, inspect, or transmit that navigation to the developer.</p>
 
       <h2>Data Collection and Sharing</h2>
-      <p>Runner Shortcut Hub does not collect, sell, share, or transmit user data to the developer. It does not use analytics, advertising SDKs, tracking pixels, or remotely hosted executable code.</p>
-      <p>The extension's use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. Data is used only to provide the user-facing dashboard features, is not transferred for advertising or credit-related purposes, and is not made available for human review.</p>
+      <p>Runner Shortcut Hub does not collect, sell, share, or transmit user data to the developer. It does not use analytics, advertising SDKs, tracking pixels, or remotely hosted executable code. Data leaves your device only through the backups you enable, to your own Google Drive or the folder you choose.</p>
+      <p>The extension's use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. Data is used only to provide the user-facing dashboard and backup features, is not transferred for advertising or credit-related purposes, and is not made available for human review.</p>
 
       <h2>Permissions</h2>
       <ul>
@@ -79,14 +86,16 @@
         <li><code>management</code>: lets the user disable Runner Shortcut Hub itself from its own interface to restore Chrome's original new tab page. The extension does not manage other extensions.</li>
         <li><code>storage</code>: saves dashboard data and preferences locally in Chrome.</li>
         <li><code>unlimitedStorage</code>: allows optional user-uploaded icons, wallpapers, and appearance presets to remain available locally without a small storage quota interrupting those features.</li>
-        <li><code>identity</code>: obtains Google OAuth authorization only for user-initiated Drive backup or restore.</li>
-        <li><code>https://www.googleapis.com/*</code>: sends authenticated HTTPS requests directly to Google Drive APIs for the optional backup feature.</li>
+        <li><code>activeTab</code>: reads the current tab's URL and title only after you click the toolbar button, press its shortcut, or use the right-click menu, so you can save the page.</li>
+        <li><code>contextMenus</code>: adds the "Add to Runner" item to the right-click menu for pages and links.</li>
+        <li><code>alarms</code>: schedules the hourly check for optional automatic Google Drive backup.</li>
+        <li><code>identity</code>: obtains Google OAuth authorization for the optional Google Drive backup features.</li>
+        <li><code>https://www.googleapis.com/*</code>: sends authenticated HTTPS requests directly to Google Drive APIs for the optional backup features.</li>
       </ul>
 
       <h2>Data Retention and Deletion</h2>
       <p>Data remains in local Chrome extension storage until the user deletes it or uninstalls the extension. Users can delete shortcuts and categories, clear search history, remove custom backgrounds, or reset appearance settings from the extension interface. Uninstalling the extension removes its locally stored data according to Chrome's storage behavior.</p>
-
-      <p>Cloud backups remain in your Google Drive until you delete them there. Removing a local preset or uninstalling the extension does not delete the cloud backup. You can revoke the app's access from your Google Account connections settings and delete the Runner Shortcut Hub backup folder in Drive. Revoking authorization and deleting backup files are separate actions.</p>
+      <p>Cloud backups remain in your Google Drive until you delete them there or the extension moves older complete backups to your Drive trash under the 10-backup limit. Disconnecting, removing a local preset or uninstalling the extension does not delete cloud backups. You can revoke the app's access from your Google Account connections settings and delete the Runner Shortcut Hub folders in Drive. Revoking authorization and deleting backup files are separate actions. Folder backups remain in the folder you chose until you delete them.</p>
 
       <h2>Changes</h2>
       <p>If this privacy policy changes, the updated version will be posted at the same public URL with a revised date.</p>
